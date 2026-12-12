@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn==0.30.0
+python-multipart==0.0.9
+pypdf==4.0.0
+Pillow==10.4.0
+ocrmypdf==16.0.0
+reportlab==4.1.0
+pikepdf==9.0.0
+pdfplumber==0.11.0
+pdf2docx==0.5.8
